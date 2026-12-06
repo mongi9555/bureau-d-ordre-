@@ -1,0 +1,6 @@
+{
+  "name": "Bureau d'Ordre Numérique",
+  "description": "Application exécutable PWA pour le Bureau d'Ordre : enregistrement des courriers, archivage local des documents numérisés et connexion Gmail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
